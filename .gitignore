@@ -1,5 +1,4 @@
-@'
-# Dependencies
+﻿# Dependencies
 node_modules/
 **/node_modules/
 
@@ -30,4 +29,3 @@ coverage/
 .DS_Store
 Thumbs.db
 .vscode/
-'@ | Set-Content .gitignore
